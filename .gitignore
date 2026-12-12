@@ -1,0 +1,64 @@
+# ==============================================================================
+# Gurukul.AI Decks & Demo Videos — .gitignore
+# Note: Final .mp4 demo videos, .pptx/.pdf pitch decks, .png screenshots,
+#       walkthrough .md files, and Antigravity skills/scripts ARE tracked.
+# ==============================================================================
+
+# --- OS & File System Junk ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+
+# --- Temporary Rendering, Scratch & Intermediate Frame Outputs ---
+scratch/
+frames/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log
+*.avi
+*.raw
+*.yuv
+
+# --- Office / Pitch Deck Lock & Auto-Recovery Files ---
+~$*.pptx
+~$*.ppt
+~$*.docx
+~$*.xlsx
+*.~lock.*
+
+# --- IDE & Editor Metadata ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- Python / Node Tooling & Virtual Environments ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+node_modules/
+
+# --- Secrets & Local Environment Files ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
