@@ -59,6 +59,7 @@ As collateral is generated for additional Gurukul.AI portals and services, follo
 | :--- | :--- | :--- | :--- | :--- |
 | **BizOps & Subscription Governance** | [`Gurukul_AI_BizOps_Investor_Pitch_Video.mp4`](./gurukul-ai-bizops/demo-videos/Gurukul_AI_BizOps_Investor_Pitch_Video.mp4) | `3:00` (`180s`) • `16.52 MB` | [`bizops_investor_pitch_video_walkthrough.md`](./gurukul-ai-bizops/artefacts/bizops_investor_pitch_video_walkthrough.md) | `gurukul-ai-bizops-service` (`:8086`), `gurukul-ai-email-notification-service` |
 | **Admin Control Center** *(2 Sections: `SUPER-ADMIN` & `ADMIN`/`SYS-ADMIN`)* | [`Gurukul_AI_Admin_Investor_Pitch_Video.mp4`](./gurukul-ai-admin/demo-videos/Gurukul_AI_Admin_Investor_Pitch_Video.mp4) | `3:00` (`180s`) • `16.44 MB` | [`admin_investor_pitch_video_walkthrough.md`](./gurukul-ai-admin/artefacts/admin_investor_pitch_video_walkthrough.md) | `gurukul-ai-user-iam-and-rbac-mgmt-service` (`:8082`), `gurukul-ai-user-profile-mgmt-service` (`:8083`), `gurukul-ai-config-props-mgmt-service` (`:8085`) |
+| **Institutional Faculty Question Bank KB RAG** *(2 Sections: `FACULTY` & `ADMIN`)* | [`Gurukul_AI_KB_RAG_Investor_Pitch_Video.mp4`](./gurukul-ai-question-bank-kb-rag/demo-videos/Gurukul_AI_KB_RAG_Investor_Pitch_Video.mp4) | `3:00` (`180s`) � `16.76 MB` | [`kb_rag_investor_pitch_video_walkthrough.md`](./gurukul-ai-question-bank-kb-rag/artefacts/kb_rag_investor_pitch_video_walkthrough.md) | `gurukul-ai-question-bank-kb-rag-service` (`:8080`), `gurukul-ai-config-props-mgmt-service` (`:8085`), `gurukul-ai-bizops-service` (`:8086`) |
 
 ---
 
